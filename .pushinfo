@@ -1,0 +1,8 @@
+{
+  "name": "ProxyShield-WebSocket",
+  "original_name": "web-proxy-ws",
+  "type": "proxy",
+  "stack": "Express 4.x, http-proxy-middleware",
+  "year": "2023",
+  "description": "Надежный HTTP прокси-сервер с поддержкой middleware"
+}
